@@ -1,0 +1,39 @@
+# Rollback
+## PT-PT
+O `ArchDev` usa `Btrfs + Snapper` para snapshots e rollback.
+### Helper global
+```bash
+archdev-rollback list
+archdev-rollback create pre-update-manual
+archdev-rollback last
+archdev-rollback 75
+O que faz cada comando
+- list — lista snapshots existentes
+- create — cria snapshot manual com uma descrição
+- last — usa o último snapshot pre-apply conhecido
+- <id> — faz rollback para um snapshot específico
+Quando usar
+- antes de updates mais arriscados
+- depois de uma instalação ou alteração falhada
+- quando o sistema fica instável após mudanças recentes
+Notas importantes
+- o helper não depende de manter ~/ArchDev3.0
+- o helper usa snapper
+- após rollback, normalmente deves reiniciar o sistema
+- last depende do ficheiro de estado:
+  - ~/.local/state/archdev/last-apply.env
+Exemplo
+archdev-rollback list
+archdev-rollback last
+sudo reboot
+EN
+Rollback is based on Btrfs + Snapper.
+Use:
+archdev-rollback list
+archdev-rollback create pre-update-manual
+archdev-rollback last
+archdev-rollback 75
+Notes
+- the helper works independently of the repository folder
+- it relies on snapper
+- a reboot is usually required after rollback
