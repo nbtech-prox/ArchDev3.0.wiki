@@ -77,10 +77,10 @@ Everything in `dev`, plus:
 | Quero ir para... | Página |
 |---|---|
 | página inicial | [[Home]] |
-| instalação | [[Installation]] |
-| arquitetura 4.0 | [[ArchDev-4.0]] |
-| validação | [[Doctor]] |
-| rollback | [[Rollback]] |
-| tema dinâmico | [[Dynamic-Wallpaper-Theming]] |
-| pós-instalação | [[Post-Install]] |
-| troubleshooting | [[Troubleshooting]] |
+| instalação | [[01-Installation]] |
+| arquitetura 4.0 | [[03-ArchDev-4.0]] |
+| validação | [[04-Doctor]] |
+| rollback | [[05-Rollback]] |
+| tema dinâmico | [[06-Dynamic-Wallpaper-Theming]] |
+| pós-instalação | [[07-Post-Install]] |
+| troubleshooting | [[08-Troubleshooting]] |
