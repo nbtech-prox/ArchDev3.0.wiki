@@ -40,10 +40,10 @@ Rollback is based on `Btrfs + Snapper`.
 | Quero ir para... | Página |
 |---|---|
 | página inicial | [[Home]] |
-| instalação | [[Installation]] |
-| perfis | [[Profiles]] |
-| arquitetura 4.0 | [[ArchDev-4.0]] |
-| validação | [[Doctor]] |
-| tema dinâmico | [[Dynamic-Wallpaper-Theming]] |
-| pós-instalação | [[Post-Install]] |
-| troubleshooting | [[Troubleshooting]] |
+| instalação | [[01-Installation]] |
+| perfis | [[02-Profiles]] |
+| arquitetura 4.0 | [[03-ArchDev-4.0]] |
+| validação | [[04-Doctor]] |
+| tema dinâmico | [[06-Dynamic-Wallpaper-Theming]] |
+| pós-instalação | [[07-Post-Install]] |
+| troubleshooting | [[08-Troubleshooting]] |
