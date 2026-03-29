@@ -60,3 +60,4 @@ This page documents the recommended installation flow for both:
 | tema dinâmico | [[06-Dynamic-Wallpaper-Theming]] |
 | pós-instalação | [[07-Post-Install]] |
 | troubleshooting | [[08-Troubleshooting]] |
+| atalhos de teclado | [[09-Keybindings]] |
