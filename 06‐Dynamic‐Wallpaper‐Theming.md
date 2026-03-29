@@ -57,3 +57,4 @@ The desktop supports wallpaper-driven dynamic theming.
 | rollback | [[05-Rollback]] |
 | pós-instalação | [[07-Post-Install]] |
 | troubleshooting | [[08-Troubleshooting]] |
+| atalhos de teclado | [[09-Keybindings]] |
