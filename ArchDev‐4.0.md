@@ -61,10 +61,10 @@ Isto permite manter o projeto mais reutilizável para:
 | Quero ir para... | Página |
 |---|---|
 | página inicial | [[Home]] |
-| instalação | [[Installation]] |
-| perfis | [[Profiles]] |
-| validação | [[Doctor]] |
-| rollback | [[Rollback]] |
-| tema dinâmico | [[Dynamic-Wallpaper-Theming]] |
-| pós-instalação | [[Post-Install]] |
-| troubleshooting | [[Troubleshooting]] |
+| instalação | [[01-Installation]] |
+| perfis | [[02-Profiles]] |
+| validação | [[04-Doctor]] |
+| rollback | [[05-Rollback]] |
+| tema dinâmico | [[06-Dynamic-Wallpaper-Theming]] |
+| pós-instalação | [[07-Post-Install]] |
+| troubleshooting | [[08-Troubleshooting]] |
