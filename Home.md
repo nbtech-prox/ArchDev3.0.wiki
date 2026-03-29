@@ -13,6 +13,7 @@ O projeto tem hoje dois fluxos:
 | perceber o tema dinâmico | [[06-Dynamic-Wallpaper-Theming]] |
 | fazer tarefas pós-instalação | [[07-Post-Install]] |
 | resolver problemas | [[08-Troubleshooting]] |
+| atalhos de teclado | [[09-Keybindings]] |
 ## Estado atual
 - o fluxo `3.0` continua estável
 - o fluxo `4.0` já suporta:
@@ -33,3 +34,4 @@ O projeto tem hoje dois fluxos:
 | understand dynamic theming | [[06-Dynamic-Wallpaper-Theming]] |
 | follow post-install steps | [[07-Post-Install]] |
 | troubleshoot issues | [[08-Troubleshooting]] |
+| Keybindings | [[09-Keybindings]] |
