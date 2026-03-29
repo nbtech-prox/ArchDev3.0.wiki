@@ -1,7 +1,11 @@
-# Profiles
-## PT-PT
-O `ArchDev` organiza a instalação em três perfis principais.
-### `minimal`
+O `ArchDev` organiza a instalação em três perfis principais. O objetivo é permitir uma instalação progressiva, sem obrigar toda a stack em todas as máquinas.
+## Visão rápida
+| Perfil | Para quem | O que instala |
+|---|---|---|
+| `minimal` | desktop base | UI, browser, terminal, segurança, snapshots |
+| `dev` | workstation de desenvolvimento | `minimal` + Docker, PHP, Python, PostgreSQL, Node, OpenCode |
+| `full` | workstation completa | `dev` + ferramentas adicionais de produtividade e tooling |
+## `minimal`
 Inclui:
 - desktop base
 - browser
@@ -12,7 +16,7 @@ Inclui:
 - clipboard
 - segurança base
 - `Btrfs`, `Snapper`, `UFW`, `Fail2ban`
-### `dev`
+## `dev`
 Inclui tudo do `minimal` e acrescenta:
 - Docker
 - Laravel / PHP / Composer
@@ -20,7 +24,7 @@ Inclui tudo do `minimal` e acrescenta:
 - PostgreSQL
 - Node / npm
 - OpenCode
-### `full`
+## `full`
 Inclui tudo do `dev` e acrescenta:
 - ferramentas extra de produtividade
 - Bun, pnpm, yarn
@@ -32,11 +36,19 @@ Inclui tudo do `dev` e acrescenta:
 - shellcheck
 - ansible-lint
 - tooling adicional
-### Distinção importante
-- `profile` = o que instalar
-- `host_vars` = como adaptar ao hardware da máquina
+## Distinção importante
+| Conceito | Significa |
+|---|---|
+| `profile` | o que instalar |
+| `host_vars` | como adaptar a instalação ao hardware da máquina |
 ## EN
-Profiles:
+`ArchDev` currently uses three main profiles.
+## Quick view
+| Profile | Purpose |
+|---|---|
+| `minimal` | desktop base |
+| `dev` | development workstation |
+| `full` | complete workstation |
 ### `minimal`
 - desktop base
 - browser
@@ -58,6 +70,17 @@ Everything in `minimal`, plus:
 Everything in `dev`, plus:
 - extra developer and productivity tooling
 - Redis, DBeaver, pgcli, Bun, pnpm, yarn, tmux, just, shellcheck, ansible-lint, etc.
-### Important distinction
+## Important distinction
 - `profile` = what gets installed
 - `host_vars` = how installation adapts to the machine
+## Navegação
+| Quero ir para... | Página |
+|---|---|
+| página inicial | [[Home]] |
+| instalação | [[Installation]] |
+| arquitetura 4.0 | [[ArchDev-4.0]] |
+| validação | [[Doctor]] |
+| rollback | [[Rollback]] |
+| tema dinâmico | [[Dynamic-Wallpaper-Theming]] |
+| pós-instalação | [[Post-Install]] |
+| troubleshooting | [[Troubleshooting]] |
