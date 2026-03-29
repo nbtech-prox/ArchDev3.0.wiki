@@ -33,16 +33,3 @@ O projeto tem hoje dois fluxos:
 | understand dynamic theming | [[Dynamic-Wallpaper-Theming]] |
 | follow post-install steps | [[Post-Install]] |
 | troubleshoot issues | [[Troubleshooting]] |
-E em cada página da Wiki, no fim, acrescenta isto:
----
-## Navegação
-| Quero ir para... | Página |
-|---|---|
-| página inicial | [[Home]] |
-| perfis | [[Profiles]] |
-| arquitetura 4.0 | [[ArchDev-4.0]] |
-| validação | [[Doctor]] |
-| rollback | [[Rollback]] |
-| tema dinâmico | [[Dynamic-Wallpaper-Theming]] |
-| pós-instalação | [[Post-Install]] |
-| troubleshooting | [[Troubleshooting]] |
