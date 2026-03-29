@@ -5,14 +5,14 @@ O projeto tem hoje dois fluxos:
 ## Navegação
 | Quero... | Página |
 |---|---|
-| instalar o sistema | [[Installation]] |
-| perceber os perfis | [[Profiles]] |
-| entender a nova arquitetura | [[ArchDev-4.0]] |
-| validar o sistema | [[Doctor]] |
-| recuperar o sistema | [[Rollback]] |
-| perceber o tema dinâmico | [[Dynamic-Wallpaper-Theming]] |
-| fazer tarefas pós-instalação | [[Post-Install]] |
-| resolver problemas | [[Troubleshooting]] |
+| instalar o sistema | [[01-Installation]] |
+| perceber os perfis | [[02-Profiles]] |
+| entender a nova arquitetura | [[03-ArchDev-4.0]] |
+| validar o sistema | [[04-Doctor]] |
+| recuperar o sistema | [[05-Rollback]] |
+| perceber o tema dinâmico | [[06-Dynamic-Wallpaper-Theming]] |
+| fazer tarefas pós-instalação | [[07-Post-Install]] |
+| resolver problemas | [[08-Troubleshooting]] |
 ## Estado atual
 - o fluxo `3.0` continua estável
 - o fluxo `4.0` já suporta:
@@ -25,11 +25,11 @@ O projeto tem hoje dois fluxos:
 ## Navigation
 | I want to... | Page |
 |---|---|
-| install the system | [[Installation]] |
-| understand the profiles | [[Profiles]] |
-| understand the new architecture | [[ArchDev-4.0]] |
-| validate the system | [[Doctor]] |
-| recover the system | [[Rollback]] |
-| understand dynamic theming | [[Dynamic-Wallpaper-Theming]] |
-| follow post-install steps | [[Post-Install]] |
-| troubleshoot issues | [[Troubleshooting]] |
+| install the system | [[01-Installation]] |
+| understand the profiles | [[02-Profiles]] |
+| understand the new architecture | [[03-ArchDev-4.0]] |
+| validate the system | [[04-Doctor]] |
+| recover the system | [[05-Rollback]] |
+| understand dynamic theming | [[06-Dynamic-Wallpaper-Theming]] |
+| follow post-install steps | [[07-Post-Install]] |
+| troubleshoot issues | [[08-Troubleshooting]] |
