@@ -68,3 +68,4 @@ Isto permite manter o projeto mais reutilizável para:
 | tema dinâmico | [[06-Dynamic-Wallpaper-Theming]] |
 | pós-instalação | [[07-Post-Install]] |
 | troubleshooting | [[08-Troubleshooting]] |
+| atalhos de teclado | [[09-Keybindings]] |
