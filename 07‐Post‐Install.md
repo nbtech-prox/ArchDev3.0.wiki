@@ -52,3 +52,4 @@ After installation, the first recommended step is:
 | rollback | [[05-Rollback]] |
 | tema dinâmico | [[06-Dynamic-Wallpaper-Theming]] |
 | troubleshooting | [[08-Troubleshooting]] |
+| atalhos de teclado | [[09-Keybindings]] |
