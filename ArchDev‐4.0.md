@@ -1,21 +1,21 @@
-# ArchDev-4.0
-## PT-PT
-O `ArchDev 4.0` é a evolução declarativa do projeto.
-### Princípios
+O `ArchDev 4.0` é a evolução declarativa do projeto. A ideia é tornar a instalação mais previsível, mais reutilizável e mais adaptável ao hardware real.
+## Princípios
 - perfis declarativos
 - separação por domínio funcional
 - tuning por máquina fora do perfil
 - snapshots antes e depois de alterações
 - `doctor` no fim do `apply`
 - defaults seguros para VM e hardware genérico
-### O que já existe
-- `playbooks/site-4.yml`
-- `scripts/archdev`
-- deteção assistida de hardware
-- `inventories/host_vars/<hostname>.yml`
-- adaptação a `vmware`, `virtualbox`, `kvm`
-- validação real em VM para `minimal` e `full`
-### Estrutura da 4.0
+## O que já existe
+| Área | Estado |
+|---|---|
+| `playbooks/site-4.yml` | já concluída |
+| `scripts/archdev` | já concluída |
+| deteção assistida de hardware | já concluída |
+| `host_vars` por hostname | já concluída |
+| adaptação a VMs | já concluída |
+| validação real em VM (`minimal`, `full`) | já concluída |
+## Estrutura da 4.0
 - `base`
 - `security`
 - `aur`
@@ -27,7 +27,7 @@ O `ArchDev 4.0` é a evolução declarativa do projeto.
 - `laravel`
 - `postgresql`
 - `opencode`
-### O que isto significa na prática
+## Ideia central
 O `4.0` tenta separar duas perguntas:
 - **o que instalar?** → perfil
 - **como adaptar à máquina real?** → `host_vars`
@@ -35,19 +35,36 @@ Isto permite manter o projeto mais reutilizável para:
 - máquinas físicas AMD
 - hardware genérico
 - VMs
+## Estado atual da migração
+- o fluxo `3.0` continua estável
+- o `4.0` já suporta deteção assistida de hardware
+- o `doctor` já valida por perfil e por hardware
+- `Hyprland` e `SDDM` já têm tratamento específico para VMs
+- `minimal` e `full` já foram validados em VM Arch Linux limpa
 ## EN
 `ArchDev 4.0` is the declarative evolution of the project.
-### Core ideas
+## Core ideas
 - declarative profiles
 - functional role separation
-- machine-specific tuning outside the global profile
-- snapshots before and after relevant changes
-- post-apply validation with `doctor`
-- safe defaults for VMs and generic hardware
-### Already available
+- host-aware tuning
+- safer defaults for VMs and generic hardware
+- post-apply validation
+- predictable rollback paths
+## Already available
 - `playbooks/site-4.yml`
 - `scripts/archdev`
 - assisted hardware detection
-- host-specific vars in `inventories/host_vars/<hostname>.yml`
-- VM-aware handling for `vmware`, `virtualbox`, and `kvm`
+- host-specific vars
+- VM-aware handling
 - validated VM runs for `minimal` and `full`
+## Navegação
+| Quero ir para... | Página |
+|---|---|
+| página inicial | [[Home]] |
+| instalação | [[Installation]] |
+| perfis | [[Profiles]] |
+| validação | [[Doctor]] |
+| rollback | [[Rollback]] |
+| tema dinâmico | [[Dynamic-Wallpaper-Theming]] |
+| pós-instalação | [[Post-Install]] |
+| troubleshooting | [[Troubleshooting]] |
